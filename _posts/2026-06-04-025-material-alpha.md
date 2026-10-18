@@ -12,6 +12,10 @@ gallery:
   - img: Screenshot_2025-02-03_at_14.15.43-cc5e3dd039b4dcc2.png
     alt: "thumbnail"
     title: "Image 1"
+embed_media:
+  file: Screenshot_2025-02-03_at_14.15.43-cc5e3dd039b4dcc2.png
+  width: 1038
+  height: 520
 ---
 
 Adjust MMD Material > Alpha to add transparency.

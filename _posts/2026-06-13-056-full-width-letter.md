@@ -11,6 +11,10 @@ gallery:
   - img: Screenshot_2025-10-24_at_18.38.02-b59f53162582cf98.png
     alt: "thumbnail"
     title: "Image 1"
+embed_media:
+  file: Screenshot_2025-10-24_at_18.38.02-b59f53162582cf98.png
+  width: 950
+  height: 420
 ---
 
 They are different letters. MMD uses full-width numbers for fingers (like 右親指０ and 右人指１)

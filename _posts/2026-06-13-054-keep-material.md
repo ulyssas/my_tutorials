@@ -11,6 +11,10 @@ gallery:
   - img: Screenshot_2025-11-16_at_15.13.53-7f5c4e3431b451a0.png
     alt: "thumbnail"
     title: "Image 1"
+embed_media:
+  file: Screenshot_2025-11-16_at_15.13.53-7f5c4e3431b451a0.png
+  width: 1120
+  height: 738
 ---
 
 Make them unique by clicking on this number.

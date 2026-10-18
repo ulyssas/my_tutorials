@@ -12,6 +12,10 @@ gallery:
   - img: lowerbody-50b0ce72c410c550.png
     alt: "thumbnail"
     title: "Image 1"
+embed_media:
+  file: lowerbody-50b0ce72c410c550.png
+  width: 1008
+  height: 348
 ---
 
 Most humanoid models (FBX, VRM, etc.) have a bone called pelvis (also called hips or spine).
