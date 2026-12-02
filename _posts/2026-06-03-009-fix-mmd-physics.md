@@ -34,6 +34,7 @@ if that didn't work, you can
 
 - update world again
 - toggle physics on/off: delete the bake, enable physics again and rebake the physics.
+- remove all overlaps in rigid bodies: **known way to reduce physics lag**
 
 You should build the model (enable Physics, SDEF, morph drivers) before importing motion.
 
