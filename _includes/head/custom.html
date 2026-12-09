@@ -10,6 +10,26 @@
 {% endif %}
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
+<!-- m17n -->
+<script>
+  (function() {
+    // Use saved lang settings if it exists
+    // Check browser lang, use 'en' by default
+    let saved = null;
+    try {
+      saved = localStorage.getItem('site_lang');
+    } catch (e) {}
+    const browserLang = (navigator.language || navigator.userLanguage || '').startsWith('ja') ? 'ja' : 'en';
+    const currentLang = saved || browserLang;
+
+    if (currentLang === 'ja') {
+      document.documentElement.setAttribute('data-lang', 'ja');
+    } else {
+      document.documentElement.setAttribute('data-lang', 'en');
+    }
+  })();
+</script>
+
 <!-- Discord / OGP Direct Embed -->
 {% if page.embed_media %}
   {% include resolve-path.html file=page.embed_media.file %}

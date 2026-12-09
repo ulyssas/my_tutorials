@@ -11,6 +11,7 @@ search: false
 @import "minimal-mistakes/discord-gallery";
 @import "minimal-mistakes/gist-frame";
 
+// Lightbox
 .mfp-figure::after {
   background: transparent !important;
   box-shadow: none !important;
@@ -19,4 +20,32 @@ search: false
 .mfp-bg {
   background: #000 !important;
   opacity: 0.85 !important;
+}
+
+// --- m17n styles ---
+// EN: hide Ja by default
+.lang-ja {
+  display: none !important;
+}
+
+// JA: hide En and show Ja
+html[data-lang="ja"] {
+  .lang-en {
+    display: none !important;
+  }
+  .lang-ja {
+    display: revert !important;
+  }
+}
+
+.lang-select-box {
+  align-self: center;
+  margin: 0;
+  background: transparent;
+  color: inherit;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 4px;
+  font-size: 0.85em;
+  cursor: pointer;
+  outline: none;
 }

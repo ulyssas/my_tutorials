@@ -33,7 +33,10 @@ layout: default
         <header>
           {% if page.title -%}
           <h1 id="page-title" class="page__title p-name" itemprop="headline">
-            <a href="{{ page.url | absolute_url }}" itemprop="url">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</a>
+            <a href="{{ page.url | absolute_url }}" itemprop="url">
+              <span class="lang-en">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+              <span class="lang-ja">{{ page.title_ja | default: page.title | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+            </a>
           </h1>
           {%- endif %}
           {% include page__meta.html locale=locale %}
@@ -49,7 +52,18 @@ layout: default
             </nav>
           </aside>
         {% endif %}
-        {{ content }}
+        {% comment %} look for <!-- ja -->, split & wrap in div {% endcomment %}
+        {% if content contains '<!-- ja -->' %}
+          {% assign parts = content | split: '<!-- ja -->' %}
+          <div class="lang-en">
+            {{ parts[0] }}
+          </div>
+          <div class="lang-ja">
+            {{ parts[1] }}
+          </div>
+        {% else %}
+          {{ content }}
+        {% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn btn--primary">{{ site.data.ui-text[locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 

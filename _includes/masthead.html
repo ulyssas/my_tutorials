@@ -18,11 +18,22 @@
               <a
                 href="{{ link.url | relative_url }}"
                 {% if link.description %} title="{{ link.description }}"{% endif %}
-                {% if link.target %} target="{{ link.target }}"{% endif %}
-              >{{ link.title }}</a>
+                {% if link.target %} target="{{ link.target }}"{% endif %}>
+                <span class="lang-en">{{ link.title }}</span>
+                <span class="lang-ja">{{ link.title_ja | default: link.title }}</span>
+              </a>
             </li>
           {%- endfor -%}
         </ul>
+
+        <!-- Language switcher -->
+        <div class="lang-switcher-wrap">
+          <select id="lang-switcher" class="lang-select-box" aria-label="Language">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
+
         {% if site.search == true %}
         <button class="search__toggle" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[locale].search_label | default: "Toggle search" }}</span>

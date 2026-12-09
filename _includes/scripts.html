@@ -7,6 +7,13 @@
   <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endif %}
 
+<!-- Disable FitVids.js -->
+<script>
+  if (window.jQuery) {
+    window.jQuery.fn.fitVids = function() { return this; };
+  }
+</script>
+
 {% if site.search == true or page.layout == "search" %}
   {%- assign search_provider = site.search_provider | default: "lunr" -%}
   {%- case search_provider -%}
@@ -27,6 +34,21 @@
     <script src="{{ script | relative_url }}"></script>
   {% endfor %}
 {% endif %}
+
+<script>
+  (function() {
+    const switcher = document.getElementById("lang-switcher");
+    if (!switcher) return;
+
+    switcher.value = document.documentElement.getAttribute("data-lang") || "en";
+    switcher.addEventListener("change", function() {
+      document.documentElement.setAttribute("data-lang", this.value);
+      try {
+        localStorage.setItem("site_lang", this.value);
+      } catch (e) {}
+    });
+  })();
+</script>
 
 {% if site.author.timezone %}
 <script>

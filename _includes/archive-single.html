@@ -6,10 +6,14 @@
 {% endif %}
 
 {% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+  {% assign title_en = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+  {% assign title_ja = post.title_ja | default: post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
-  {% assign title = post.title %}
+  {% assign title_en = post.title %}
+  {% assign title_ja = post.title_ja | default: post.title %}
 {% endif %}
+
+{% capture title %}<span class="lang-en">{{ title_en }}</span><span class="lang-ja">{{ title_ja }}</span>{% endcapture %}
 
 <div class="{{ include.type | default: 'list' }}__item">
   <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork"{% if post.locale %} lang="{{ post.locale }}"{% endif %}>
@@ -26,6 +30,20 @@
       {% endif %}
     </h2>
     {% include page__meta.html locale=locale type=include.type %}
-    {% if post.excerpt %}<p class="archive__item-excerpt p-summary" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>{% endif %}
+    {% if post.excerpt %}
+      {% assign excerpt_en = post.excerpt | markdownify | strip_html | truncate: 160 %}
+      {% if post.excerpt_ja %}
+        {% assign excerpt_ja = post.excerpt_ja | markdownify | strip_html | truncate: 160 %}
+      {% elsif post.content contains '<!-- ja -->' %}
+        {% assign ja_body = post.content | split: '<!-- ja -->' | last | markdownify | strip_html | strip_newlines %}
+        {% assign excerpt_ja = ja_body | truncate: 160 %}
+      {% else %}
+        {% assign excerpt_ja = excerpt_en %}
+      {% endif %}
+
+      <p class="archive__item-excerpt p-summary" itemprop="description">
+        <span class="lang-en">{{ excerpt_en }}</span><span class="lang-ja">{{ excerpt_ja }}</span>
+      </p>
+    {% endif %}
   </article>
 </div>

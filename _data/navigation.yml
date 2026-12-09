@@ -1,7 +1,10 @@
 main:
   - title: "Categories"
+    title_ja: "カテゴリー"
     url: /categories/
   - title: "Tags"
+    title_ja: "タグ"
     url: /tags/
   - title: "About"
+    title_ja: "概要"
     url: /about/
