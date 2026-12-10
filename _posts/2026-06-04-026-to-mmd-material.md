@@ -1,5 +1,6 @@
 ---
 title: "How to convert to MMD material"
+title_ja: "MMDマテリアルへの変換方法"
 redirect_from:
   - /026
   - /26
@@ -21,5 +22,13 @@ embed_media:
 If your material is using BSDF nodes or Emission, you can convert them into MMD shader (MMDShaderDev).
 
 Select the mesh and click this button. (Model Setup > Material)
+
+{% include discord-gallery.html id="gallery" %}
+
+<!-- ja -->
+
+マテリアルがBSDFノードまたは放射を使用している場合、MMDシェーダー (MMDShaderDev) に変換できます。
+
+メッシュを選択し、このボタンをクリックします。（モデル設定 > マテリアル）
 
 {% include discord-gallery.html id="gallery" %}

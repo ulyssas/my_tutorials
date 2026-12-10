@@ -1,5 +1,6 @@
 ---
 title: "How to bake textures"
+title_ja: "テクスチャのベイク方法"
 redirect_from:
   - /032
   - /32
@@ -40,12 +41,35 @@ With texture baking, you can combine multiple textures into one.
 - Make new UVMap and select it
 - Enter Edit mode and UV -> Unwrap Minimum Stretch
 - Render Engine -> Cycles
-- Bake Type: Diffuse Bake, Contributions: Color
+- Bake Type: Diffuse, Contributions: Color
 - Hit bake
 
 {% include discord-gallery.html id="gallery1" %}
 
 Now you should have something like this, so save that to somewhere and make new material from it.
+
+{% include discord-gallery.html id="gallery2" %}
+
+{% include discord-gallery.html id="gallery3" %}
+
+credit: Saber by 流云景
+
+<!-- ja -->
+
+テクスチャベイクを使うと、複数のテクスチャを1枚にまとめられます。
+
+- すべてのメッシュを選択し、Ctrl+Jで結合
+- 新しいテクスチャを作成
+- すべてのマテリアルにコピーし、ノードをもう一度クリックして**選択状態 （白線）**にする
+- 新しいUVマップを作成して選択
+- 編集モードに入り、UV -> 最小ストレッチで展開
+- レンダーエンジンをCyclesに変更
+- ベイクタイプ: ディフューズ、寄与: カラー
+- ベイクを実行
+
+{% include discord-gallery.html id="gallery1" %}
+
+次のようなテクスチャが得られるはずなので、保存して新しいマテリアルを作成します。
 
 {% include discord-gallery.html id="gallery2" %}
 

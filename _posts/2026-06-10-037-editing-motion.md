@@ -1,5 +1,6 @@
 ---
 title: "How to edit motions in Blender"
+title_ja: "Blenderでモーションを編集する方法"
 redirect_from:
   - /037
   - /37
@@ -24,6 +25,18 @@ You can edit motions in Graph Editor. You can swap Time Line in the bottom with 
 If you select a bone in Pose Mode, you should be able to see how they move. From here, you can edit keyframes.
 
 If you rotate bones in Viewport (3d view), you can insert new key with shortcut `I`.
+
+{% include discord-gallery.html id="gallery" %}
+
+credit: Furina (Genshin Impact)
+
+<!-- ja -->
+
+グラフエディターでモーションを編集できます。下部のタイムラインをこのエディターに切り替えられます。
+
+ポーズモードでボーンを選択すると、ボーンの動きを確認できます。ここからキーフレームを編集できます。
+
+ビューポート（3Dビュー）でボーンを回転させると、ショートカット `I` で新しいキーを挿入できます。
 
 {% include discord-gallery.html id="gallery" %}
 

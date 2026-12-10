@@ -1,5 +1,6 @@
 ---
 title: "How to use VRM 1.x SpringBone in Blender"
+title_ja: "BlenderでVRM 1.x SpringBoneを使う方法"
 redirect_from:
   - /077
   - /77
@@ -19,6 +20,14 @@ gallery:
 ---
 
 You need to click `Enable Animation`, and press space to start animation.
+
+{% include discord-gallery.html id="gallery" %}
+
+credit: Mita by me ([link](https://hub.vroid.com/characters/1839184466880261007/models/5934303313353170999))
+
+<!-- ja -->
+
+`アニメーションを有効にする`をクリックし、Spaceキーを押してアニメーションを開始します。
 
 {% include discord-gallery.html id="gallery" %}
 

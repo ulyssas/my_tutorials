@@ -1,5 +1,6 @@
 ---
 title: "How to add transparency to material"
+title_ja: "マテリアルを透過させる方法"
 redirect_from:
   - /025
   - /25
@@ -19,5 +20,11 @@ embed_media:
 ---
 
 Adjust MMD Material > Alpha to add transparency.
+
+{% include discord-gallery.html id="gallery" %}
+
+<!-- ja -->
+
+MMDマテリアルの`アルファ`を調整して透過できます。
 
 {% include discord-gallery.html id="gallery" %}

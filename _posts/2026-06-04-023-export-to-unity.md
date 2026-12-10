@@ -1,5 +1,6 @@
 ---
 title: "Export PMX as FBX for Unity"
+title_ja: "PMXをUnity用FBXにエクスポート"
 redirect_from:
   - /023
   - /23
@@ -37,6 +38,20 @@ gallery:
 - Press OK
 - Path Mode `Copy` & Embed Textures
 - Object Types=Armature&Mesh (Shift to select multiple)
+
+{% include discord-gallery.html id="gallery" %}
+
+credit: Rappa (Honkai: Star Rail)
+
+<!-- ja -->
+
+- Blender用に変換（テクスチャをFBXに埋め込むため）
+- rigidbodiesとjointsの階層を削除する
+- 翻訳の横にある小さなボタン（全体翻訳ポップアップ）を押す
+- 英語へ翻訳を選択して実行
+- OKを押す
+- パスモードを`コピー`にしてテクスチャを埋め込む
+- オブジェクトタイプでアーマチュアとメッシュを選択（Shiftで複数選択）
 
 {% include discord-gallery.html id="gallery" %}
 

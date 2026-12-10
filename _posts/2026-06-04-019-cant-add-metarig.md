@@ -1,5 +1,6 @@
 ---
 title: "What to do when you can't add metarig"
+title_ja: "メタリグを追加できないときの対処法"
 redirect_from:
   - /019
   - /19
@@ -48,6 +49,31 @@ You can edit the bone names in this panel. Make sure to edit both names.
 {% include discord-gallery.html id="gallery3" %}
 
 After renaming the bones, you can now add metarig.
+
+{% include discord-gallery.html id="gallery4" %}
+
+credit: ぺこらマミー by 如月ふむ
+
+<!-- ja -->
+
+MMD Tools Appendでメタリグの追加に失敗する場合、原因は常にボーン名が間違っているためです。
+
+{% include discord-gallery.html id="gallery1" %}
+
+モデルを確認したところ、ボーン名が間違っていました。
+
+- 右親指０ を 左親指０ に変更
+- 右親指０.001 を 右親指０ に変更
+
+親指０.R は 親指０.L、親指０.001.R は 親指０.R に変更します。
+
+{% include discord-gallery.html id="gallery2" %}
+
+このパネルでボーン名を編集できます。両方の名前を必ず変更してください。
+
+{% include discord-gallery.html id="gallery3" %}
+
+ボーン名を変更すると、メタリグを追加できるようになります。
 
 {% include discord-gallery.html id="gallery4" %}
 

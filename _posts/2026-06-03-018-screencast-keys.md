@@ -1,5 +1,6 @@
 ---
 title: "Screencast Keys"
+title_ja: "Screencast Keys"
 redirect_from:
   - /018
   - /18
@@ -22,5 +23,15 @@ I use [Screencast Keys](https://extensions.blender.org/add-ons/screencast-keys/)
 {% include discord-gallery.html id="gallery1" %}
 
 Here are my current settings:
+
+{% include discord-gallery.html id="gallery2" %}
+
+<!-- ja -->
+
+Blenderのチュートリアルを撮る際は、[Screencast Keys](https://extensions.blender.org/add-ons/screencast-keys/)を使っています。
+
+{% include discord-gallery.html id="gallery1" %}
+
+現在の設定はこちらです。
 
 {% include discord-gallery.html id="gallery2" %}

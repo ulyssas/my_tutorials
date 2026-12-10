@@ -1,5 +1,6 @@
 ---
 title: "How to install MMD Tools Append"
+title_ja: "MMD Tools Appendのインストール方法"
 redirect_from:
   - /051
   - /51
@@ -14,5 +15,9 @@ embed_media:
   width: 1920
   height: 1080
 ---
+
+{% include videoPlayer.html url="Append-d25f813908379ecc.mp4" %}
+
+<!-- ja -->
 
 {% include videoPlayer.html url="Append-d25f813908379ecc.mp4" %}

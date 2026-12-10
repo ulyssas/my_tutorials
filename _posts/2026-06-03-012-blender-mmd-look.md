@@ -1,5 +1,6 @@
 ---
 title: "Replicating MMD look in Blender"
+title_ja: "BlenderでMMD風の見た目を再現する方法"
 redirect_from:
   - /012
   - /12
@@ -47,6 +48,32 @@ You can use [MMD Tools Helper](https://github.com/ulyssas/mmd_tools_helper/relea
 {% include discord-gallery.html id="gallery3" %}
 
 There are other toon shaders for Blender:
+
+- [kirytoonshader](https://cginterest.com/2022/08/01/blender-eevee-用の無料トゥーンシェーダー-kirytoonshader-ver2/)
+- [KaioToon6](https://eritokaio.gumroad.com/l/KaioToon6)
+- [LSCherry](https://github.com/lvoxx/LSCherry)
+
+credit: Lisa, Sucrose, Lumine (Genshin Impact), カルも式初音ミク
+
+<!-- ja -->
+
+簡単にプレビューするには、Workbenchを使います。`照明`を`フラット`、`カラー`を`テクスチャ`に設定します。ビュー変換は`標準`に設定することもできます。
+
+MMDモデルをプレビューする最も簡単な方法ですが、スフィアとToonには対応しておらず、透過もサポートされません。
+
+{% include discord-gallery.html id="gallery1" %}
+
+Eeveeでは完全なシェーダーに対応していますが、リアルなシェーディングではなくトゥーンシェーダーを設定する必要があります。
+
+これがトゥーンシェーダーの例です。(Before/After)
+
+{% include discord-gallery.html id="gallery2" %}
+
+[MMD Tools Helper](https://github.com/ulyssas/mmd_tools_helper/releases/)を使って、MMDShaderDevをトゥーンシェーダーに変換できます。
+
+{% include discord-gallery.html id="gallery3" %}
+
+Blenderで使えるトゥーンシェーダーは他にもあります。
 
 - [kirytoonshader](https://cginterest.com/2022/08/01/blender-eevee-用の無料トゥーンシェーダー-kirytoonshader-ver2/)
 - [KaioToon6](https://eritokaio.gumroad.com/l/KaioToon6)

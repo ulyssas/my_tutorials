@@ -1,5 +1,6 @@
 ---
 title: "How to separate parts in Blender"
+title_ja: "Blenderでパーツを分離する方法"
 redirect_from:
   - /064
   - /64
@@ -24,5 +25,14 @@ gallery:
 2. Press tab to go to edit mode. Click third icon to enable face select mode.
 3. After clicking face, you can extend selection to adjacent face from `Select Linked > Linked`.
 4. Now if you press `P`, you can separate by selection.
+
+{% include discord-gallery.html id="gallery" %}
+
+<!-- ja -->
+
+1. マテリアルで分離をクリックします。モデルが分離されます。
+2. Tabキーを押して編集モードにします。3番目のアイコンをクリックして面選択モードを有効にします。
+3. 面をクリックした後、`リンク選択 > リンク`で隣接する面まで選択範囲を広げられます。
+4. `P` を押すと、選択範囲で分離できます。
 
 {% include discord-gallery.html id="gallery" %}

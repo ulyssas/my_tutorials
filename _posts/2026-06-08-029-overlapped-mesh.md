@@ -1,5 +1,6 @@
 ---
 title: "How to fix transparent models in Cycles"
+title_ja: "Cyclesでモデルが透過して見える問題の修正方法"
 redirect_from:
   - /029
   - /29
@@ -31,6 +32,20 @@ This model has blush mesh on top of face, and skirt has backside mesh.
 {% include discord-gallery.html id="gallery1" %}
 
 To fix this, you need to separate meshes by materials, hide blush (016照れ) and move back side (00L裙-裙面+) a little bit to prevent clipping.
+
+{% include discord-gallery.html id="gallery2" %}
+
+credit: 星尘 by 椛暗
+
+<!-- ja -->
+
+Cyclesを使用していると、同じ位置に2つ以上のメッシュがあるモデルが透過して見えることがあります。
+
+このモデルでは、照れメッシュが顔の上にあり、スカートには裏面メッシュがあります。
+
+{% include discord-gallery.html id="gallery1" %}
+
+修正するには、メッシュをマテリアルで分離し、照れ（016照れ）を非表示にし、裏面（00L裙-裙面+）を少しずらしてクリッピングを防ぎます。
 
 {% include discord-gallery.html id="gallery2" %}
 

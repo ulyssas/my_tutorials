@@ -1,5 +1,6 @@
 ---
 title: "How to prevent materials from merging when exporting"
+title_ja: "エクスポート時にマテリアルが統合されるのを防ぐ方法"
 redirect_from:
   - /054
   - /54
@@ -18,5 +19,11 @@ embed_media:
 ---
 
 Make them unique by clicking on this number.
+
+{% include discord-gallery.html id="gallery" %}
+
+<!-- ja -->
+
+この数字をクリックしてマテリアルを個別にします。
 
 {% include discord-gallery.html id="gallery" %}

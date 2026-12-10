@@ -1,5 +1,6 @@
 ---
 title: "How to import pose, bake physics then export to FBX"
+title_ja: "ポーズをインポートして物理演算をベイクし、FBXにエクスポートする方法"
 redirect_from:
   - /078
   - /78
@@ -30,6 +31,25 @@ Set these options in FBX exporter:
 - Object Types: `Armature & Mesh` (shift to multi-select)
 - Disable `Add Leaf Bones`
 - Disable Animation
+
+{% include discord-gallery.html id="gallery" %}
+
+credit: Fischl (Genshin Impact)
+
+<!-- ja -->
+
+1. モデルをインポートし、モデル設定 > 組み立ての`物理演算`と、シーン設定の`ワールドを更新`をクリック
+2. モデルのルート（軸アイコン）を選択し、VPDをインポート。物理演算が壊れた場合は`物理演算`をオン/オフ
+3. モデルのメッシュを選択し、モデル設定の`Blender用に変換`をクリック
+4. 後のフレーム（例: フレーム70）まで移動して物理演算が落ち着いたことを確認し、モデルのアーマチュア（人アイコン）を選択して、ファイル > エクスポート > FBX
+
+FBXエクスポーターで次のオプションを設定します。
+
+- パスモード: `コピー`、`テクスチャを埋め込む`を有効（右側の箱アイコン）
+- 対象: `可視オブジェクト`
+- オブジェクトタイプ: `アーマチュア＆メッシュ`（Shiftで複数選択）
+- `リーフボーン追加`を無効
+- アニメーションを無効
 
 {% include discord-gallery.html id="gallery" %}
 

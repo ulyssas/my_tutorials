@@ -1,5 +1,6 @@
 ---
 title: "SDEF in Blender"
+title_ja: "BlenderでSDEF"
 redirect_from:
   - /022
   - /22
@@ -42,7 +43,29 @@ Since the armature modifier now has SDEF mask, the model might behave strangely.
 
 {% include discord-gallery.html id="gallery2" %}
 
-SDEF driver might occasionally break, so you may need to press SDEF button again. In my experience, `Bulk` mode seems to be more stable.
+SDEF driver might occasionally break, so you may need to press SDEF button again.
+
+{% include discord-gallery.html id="gallery3" %}
+
+credit: Appearance Miku by ままま、アラン・スミシー
+
+<!-- ja -->
+
+SDEFはスキニングアルゴリズムの一種です。BlenderはBDEF（ボーン変形）を使用しますが、MMDではSDEF（球面変形）を使えます。
+
+関節などメッシュの曲がりが大きい部分で効果的です。
+
+PmxEditorでモデルを開き、表示を`Weight Type`に設定すると、SDEFが紫色で表示されます。
+
+{% include discord-gallery.html id="gallery1" %}
+
+SDEFはBlenderネイティブではサポートされていないため、ドライバーを作成する必要があります。ドライバーを有効にすると、新しいシェイプキー`(mmd_sdef_skinning)`が追加されます。
+
+アーマチュアモディファイアにSDEFマスクが追加されるため、モデルが意図しない動きをする場合があります。
+
+{% include discord-gallery.html id="gallery2" %}
+
+SDEFドライバーが壊れた場合は、SDEFボタンをもう一度押す必要があります。
 
 {% include discord-gallery.html id="gallery3" %}
 
