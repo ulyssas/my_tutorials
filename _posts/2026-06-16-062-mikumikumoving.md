@@ -1,5 +1,6 @@
 ---
 title: "Advantages of MMM"
+title_ja: "MMMの特長"
 redirect_from:
   - /062
   - /62
@@ -38,6 +39,22 @@ gallery:
 - multi light by default
 
 MMM has a lot more to offer. You can read more about MMM from [here](https://sites.google.com/site/mikumikumovingeng/).
+
+{% include discord-gallery.html id="gallery" %}
+
+credit: Grayちゃん by らりほま & me
+
+<!-- ja -->
+
+- タイムライン上でモーフのグラフを表示
+- プラグインに標準対応
+- 手のアニメーション用スライダーを標準搭載
+- 物理演算のベイク
+- キャプション
+- カメラ位置ビュー
+- 複数ライトを標準搭載
+
+MMMにはほかにも多くの機能があります。詳しくは[こちら](https://sites.google.com/site/mikumikumoving/)をご覧ください。
 
 {% include discord-gallery.html id="gallery" %}
 

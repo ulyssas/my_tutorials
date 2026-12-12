@@ -1,5 +1,6 @@
 ---
 title: "How to fix physics simulation in MMD"
+title_ja: "MMDの物理演算を調整する方法"
 redirect_from:
   - /067
   - /67
@@ -35,6 +36,26 @@ After that, move 1 frame and do the opposite (**enable** physics and register). 
 {% include discord-gallery.html id="gallery2" %}
 
 This isn't perfect but makes it a little bit better.
+
+{% include discord-gallery.html id="gallery3" %}
+
+credit: 驪駒早鬼 by 塩蛙
+
+<!-- ja -->
+
+まず、`物理演算`から`トレースモード`を有効にします。トレースモードを使うと、モーション編集中に物理演算を計算してから停止できます。
+
+{% include discord-gallery.html id="gallery1" %}
+
+次に開始位置へ移動し、スカートのキーフレームを登録します。
+
+`スカート`をクリックしてスカートのボーンをすべて選択します。`ボーン操作`で物理演算を無効にしてから、登録をクリックします。登録されたキーフレームはバツ印ではなくダイヤモンド形になります。
+
+その後、1フレーム進めて逆の操作（物理演算を**有効**にして登録）をします。キーフレームは次のようになります。
+
+{% include discord-gallery.html id="gallery2" %}
+
+完璧ではありませんが、多少改善できます。
 
 {% include discord-gallery.html id="gallery3" %}
 

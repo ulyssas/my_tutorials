@@ -1,5 +1,6 @@
 ---
 title: "How to save/load bone order"
+title_ja: "ボーンの並び順を保存・読み込みする方法"
 redirect_from:
   - /080
   - /80
@@ -39,3 +40,19 @@ This window is just a launcher for plugins (called [LimitedPluginLauncher](https
 
 {% include discord-gallery.html id="gallery2" %}
 
+<!-- ja -->
+
+[闇鍋プラグイン (EtcPlugin)](https://bowlroll.net/file/9765)を使うと、ボーンの並び順を保存・読み込みできます。
+
+頭部を挿げ替えする前にボーンの順序を保存し、編集後に元の順序へ戻すのがおすすめです。
+
+- 保存: ボーンを並べ替えるテキストファイルを作成する。
+- 読み込み: ボーンをテキストファイルの順に並べ替えする。
+
+モーフ、ジョイント、剛体用のプラグインも含まれています。
+
+{% include discord-gallery.html id="gallery1" %}
+
+このウィンドウは、[LimitedPluginLauncher](https://bowlroll.net/file/19593)というプラグインランチャーです。
+
+{% include discord-gallery.html id="gallery2" %}

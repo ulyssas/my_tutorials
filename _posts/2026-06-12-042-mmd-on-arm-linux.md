@@ -1,5 +1,6 @@
 ---
 title: "Running MMD on Asahi Linux"
+title_ja: "Asahi LinuxでMMDを動かす"
 redirect_from:
   - /042
   - /42
@@ -32,6 +33,32 @@ On regular Linux x86_64 install, `protontricks` should work just fine, but becau
 {% gist 1f24a5fdefc803c8b564e2258386e27c %}
 
 Also, you probably have to set to Japanese locale/language like this:
+
+```sh
+export LANG=ja_JP.UTF-8;export LC_ALL="ja_JP"
+```
+
+{% include discord-gallery.html id="gallery2" %}
+
+credit: にがもん式霊夢, Appearance Miku by ままま、アラン・スミシー
+
+<!-- ja -->
+
+SteamとProtonを使って、Asahi Linux上でMMDとMMEを動かしてみました！
+
+{% include discord-gallery.html id="gallery1" %}
+
+macOSと違ってVulkanを使えるため、DXVKも問題なく動作します。
+
+MMEをインストールしたときは「Initialization Error」でクラッシュしましたが、winetricksで`d3dx9_43` (native, builtin) と`d3dcompiler_43` (native) をインストールすると、Proton 9.0-4で動作しました。
+
+> [Wine/ProtonでBepInExを使う](https://docs.bepinex.dev/articles/advanced/proton_wine.html)場合と似た手順です。
+
+通常のLinux x86_64環境では`protontricks`だけで問題ないはずですが、ARM環境のためシェルスクリプトを使う必要がありました。
+
+{% gist 1f24a5fdefc803c8b564e2258386e27c %}
+
+また、次のように日本語ロケール・言語を設定する必要があるかもしれません。
 
 ```sh
 export LANG=ja_JP.UTF-8;export LC_ALL="ja_JP"
